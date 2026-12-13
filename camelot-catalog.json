@@ -1,0 +1,3156 @@
+{
+ "metodo": "raiz HT=TR808BD; DnB=consenso riffs+TR909BD1; menor=A; permutacao por slot entre mods da familia",
+ "ressalva": "root_confident=false: raiz estimada (HT 24/200 cents/prominencia fracos; DnB 132/250 consenso fraco, 103 empates) - codigo Camelot e estimativa, nao fato",
+ "mods": {
+  "Black Tie - Acid Device.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Acid Eruption.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Acid Sword.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Acid War.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Atomic Cannon.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Atomic Earthquake.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Atomic Riot.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Atomic Signal.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Atomic Sword.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Atomic Synth.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Atomic War.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Bass Comet.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Bass Crush.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Bass Rocket.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Bass Synth.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Bass Volcano.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Black Earthquake.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Black Missile.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Black System.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Black Wire.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Blood Bomb.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Blood Chain.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Blood Fire.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Blood Sound.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Blood Tornado.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Blood War.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Brutal Circuit.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Brutal Comet.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Brutal Explosion.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Brutal Power.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chaos Axe.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chaos Bomb.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chaos Comet.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chaos Module.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chaos Synth.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chrome Core.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chrome Drive.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chrome Module.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Chrome War.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Cyber Cannon.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Dark Comet.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Deep Cannon.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Deep Chain.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Deep Core.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Deep Crush.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Deep System.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Deep Volcano.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Deep War.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Diamond Comet.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Diamond Power.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Diamond System.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Doom Cannon.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Doom Engine.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Drive Bomb.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Drive Core.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Drive Module.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Drive Noise.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Electric Machine.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Extreme Blade.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Extreme Circuit.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Extreme Explosion.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Final Comet.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Final War.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Fire Machine.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Fire Rave.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Fire Sound.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Force Comet.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Force Noise.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Force Tank.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Force Tornado.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Fury Engine.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Fury Explosion.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Ghost Blast.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Ghost Explosion.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Ghost Kick.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Hard Collision.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Hard Device.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Hard Fire.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Hard Pulse.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Hard Sound.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Hard Synth.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Havoc Collision.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Havoc Explosion.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Havoc Riot.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Havoc Tornado.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Havoc Unit.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Heavy Drum.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Heavy Explosion.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Heavy Power.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Heavy Tornado.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Hyper Tornado.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Hyper Volcano.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Impact Engine.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Impact Machine.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Impact Signal.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Iron Earthquake.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Iron Machine.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Iron Pulse.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Lethal Device.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Lethal Drum.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Lethal Meteor.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Lethal Module.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Lethal Synth.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Lethal System.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Max Core.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Max Earthquake.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Max Force.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Max Hurricane.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Max Noise.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Mega Collision.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Mega Pulse.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Mega Synth.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Mega Wave.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Mega Wire.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Midnight Bomb.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Midnight Cannon.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Midnight Engine.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Neon Circuit.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Neon Device.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Neon Earthquake.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Neon Eruption.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Neon Explosion.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Nitro Crush.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Nitro Device.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Nitro Kick.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Nitro Power.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Nitro Pulse.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Nitro Wire.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Nuclear Beat.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Nuclear System.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Omega Chain.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Omega Earthquake.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Omega Explosion.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Omega Power.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Omega Riot.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Phantom Fire.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Phantom Module.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Phantom System.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Phantom Volcano.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Plasma Comet.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Plasma Energy.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Plasma Force.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Plasma Hammer.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Pressure Drive.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Pressure Force.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Pressure Wave.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Psycho Avalanche.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Psycho Force.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Psycho Missile.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Psycho Noise.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Psycho Storm.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Pulse Crush.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Pulse Meteor.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Pulse Signal.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Pulse Volcano.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Rage Explosion.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Rage Machine.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Rage Power.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Rave Chain.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Rave Circuit.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Rave Energy.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Raw Crush.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Raw Eruption.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Raw Explosion.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Raw Hammer.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Savage Chain.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Savage Energy.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Savage Hurricane.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Savage Machine.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Savage Volcano.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Shadow Fire.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Shadow Storm.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Storm Rocket.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Storm Sound.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Thunder Circuit.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Thunder Riot.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Titan Storm.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Total Energy.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Total Hammer.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Total Noise.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Toxic Core.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Toxic Crush.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Turbo Hammer.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Turbo Hurricane.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Turbo Machine.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Turbo Storm.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Turbo Sword.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Ultra Machine.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Ultra Module.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Ultra Noise.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Ultra Wave.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Voltage Avalanche.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Voltage Crush.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Voltage Explosion.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Wrath Cannon.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": false
+  },
+  "Black Tie - Wrath Earthquake.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Wrath Eruption.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Zero Bomb.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Zero Signal.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "Black Tie - Zero Volcano.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "Black Tie",
+   "root_method": "808BD",
+   "root_confident": true
+  },
+  "DnB - Black Tie Atmospheric Fire.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Atmospheric Iron.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Atmospheric Mystic.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Atmospheric Warp.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Atmospheric Wave.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Bass.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Cosmic.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Dream.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Dub.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Dancefloor Eclipse.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Ghost.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Dancefloor Lumen.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Phantom.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Pressure.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Dancefloor Pulse.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Dancefloor Rebel.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Rogue.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Dancefloor Storm.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Viper.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Dancefloor Wave.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Darkstep Bass.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Darkstep Cosmic.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Darkstep Glacier.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Darkstep Soul.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Darkstep Vapor.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Bass.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Deep Chant.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Cipher.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Deep Havoc.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Iron.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Midnight.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Deep Pressure.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Quake.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Deep Ridge.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Deep Roll.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Sky.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Static.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Vortex.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Deep Wave.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Deep Xenon.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Drumfunk Break.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Drumfunk Fang.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Drumfunk Rogue.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Drumfunk Tempest.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Drumfunk Voltage.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Halftime Bass.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Halftime Echo.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Halftime Eclipse.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Halftime Flare.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Halftime Glacier.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Halftime Krypt.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Halftime Quartz.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Halftime Storm.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Halftime Tempest.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Halftime Tremor.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Hardstep Bass.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Hardstep Blaze.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Hardstep Dream.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Hardstep Funk.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Hardstep Viper.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Avalanche.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Bass.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Ember.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Fever.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Funk.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Gravity.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Havoc.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Hex.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Massive.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Onyx.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Orbit.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Pressure.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Quake.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Roller.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Serpent.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Ultra.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Umbra.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jump Up Venom.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Vortex.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jump Up Zenith.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Apex.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Bass.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Blaze.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Bolt.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Break.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Cinder.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Dark.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Delta.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Dream.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Drifter.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Dub.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Echo.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Eclipse.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Ember.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Fang.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Fever.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Fire.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Funk.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Ghost.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Glacier.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Groove.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Hex.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Ion.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Jade.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Jolt.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Krypt.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Lumen.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Magma.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Massive.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Nova.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Pressure.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Pulse.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Quake.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Quartz.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Razor.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Rebel.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Roller.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Roots.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Rumble.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Serpent.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Shadow.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Sky.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Soul.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Static.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Storm.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Tech.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Tempest.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Thunder.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Titan.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Tremor.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Umbra.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Viper.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Voltage.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Warp.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Wave.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Wild.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Xenon.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Yield.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Jungle Zenith.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Jungle Zephyr.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Bass.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Blaze.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Break.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Cosmic.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Delta.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Dream.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Drifter.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Ember.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Fang.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Flare.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Funk.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Hex.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Iron.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Krypt.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Nova.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Onyx.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Phantom.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Razor.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Roots.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Savage.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Sky.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Soul.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Tech.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Tempest.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Thunder.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Voltage.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Warp.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Liquid Wave.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Xenon.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Liquid Yield.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Bass.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Dark.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Delta.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Eclipse.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Ghost.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Gravity.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Groove.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Havoc.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Iron.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Jade.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Krypt.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Lunar.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Massive.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Mystic.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Nitro.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Phantom.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Prism.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Pulse.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Razor.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Ridge.rbm": {
+   "camelot": "7A",
+   "raiz": "D",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Rumble.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Serpent.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Sky.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Storm.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Tech.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Titan.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Ultra.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Vapor.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Neurofunk Wave.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Neurofunk Wild.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Bass.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Break.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Chant.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Crypt.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Dub.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Eclipse.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Ember.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Fang.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Fire.rbm": {
+   "camelot": "6A",
+   "raiz": "G",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Groove.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Nitro.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Nova.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Razor.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Roots.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Soul.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Ragga Jungle Storm.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Tremor.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Ultra.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Voltage.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Ragga Jungle Wave.rbm": {
+   "camelot": "3A",
+   "raiz": "A#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Bass.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Break.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Chant.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Rollers Cinder.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Crypt.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Dub.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Rollers Fever.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Groove.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Jolt.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Rollers Mystic.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Rollers Nebula.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Pressure.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Quartz.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Rogue.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Rollers Shadow.rbm": {
+   "camelot": "4A",
+   "raiz": "F",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Tech.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Rollers Titan.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Rollers Wave.rbm": {
+   "camelot": "1A",
+   "raiz": "G#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Wild.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Rollers Zephyr.rbm": {
+   "camelot": "10A",
+   "raiz": "B",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Techstep Bass.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Techstep Cinder.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Techstep Delta.rbm": {
+   "camelot": "8A",
+   "raiz": "A",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Techstep Glacier.rbm": {
+   "camelot": "12A",
+   "raiz": "C#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Techstep Inferno.rbm": {
+   "camelot": "11A",
+   "raiz": "F#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Techstep Magma.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Techstep Nebula.rbm": {
+   "camelot": "9A",
+   "raiz": "E",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Techstep Rumble.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": false
+  },
+  "DnB - Black Tie Techstep Shadow.rbm": {
+   "camelot": "2A",
+   "raiz": "D#",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  },
+  "DnB - Black Tie Techstep Storm.rbm": {
+   "camelot": "5A",
+   "raiz": "C",
+   "familia": "DnB",
+   "root_method": "consenso",
+   "root_confident": true
+  }
+ }
+}
