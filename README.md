@@ -18,3 +18,9 @@ Credits:
 See also:
 - https://github.com/pingw33n/rb-songs
 - https://pingw33n.github.io/OpenRB-338/
+Collection layout (2026-12-21): `mods/` lists only community and
+original Propellerhead-era mods (395), all with per-voice mastering
+baked in (9 panel-only mods have no samples to treat). The house
+Black Tie / DnB / Hard Drum & Bass mods (474, with covers) moved to
+`backup/` — they are no longer listed as mods; their sounds live on
+as machine drum kits in the reborn-338-samples pack.
